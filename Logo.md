@@ -1,0 +1,1 @@
+<img width="447" height="447" alt="SWR Logo" src="https://github.com/user-attachments/assets/45d5a9d1-dc07-43b2-a0a6-075a4298c7a2" />
